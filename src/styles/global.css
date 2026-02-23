@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@import "@fontsource-variable/geist/index.css";
+@import "@fontsource/plus-jakarta-sans/index.css";
+
+
+@theme {
+    --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+    --font-logo: "Plus Jakarta Sans", sans-serif;
+
+    --color-brand-primary: #000000;
+    /* Fondo principal (Negro) */
+    --color-brand-secondary: #F2E8DE;
+    /* Texto y acentos (Crema) */
+    --color-brand-white: #FFFFFF;
+
+    --color-surface-100: #111111;
+    /* Elevaciones sutiles (Card, Hover) */
+    --color-border-subtle: rgba(242, 232, 222, 0.1);
+    /* Bordes basados en el crema */
+    --color-text-muted: #a1a1aa;
+    /* Gris para textos menos importantes */
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    background-color: var(--color-brand-black);
+    color: var(--color-brand-cream);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+html {
+    scroll-behavior: smooth;
+}

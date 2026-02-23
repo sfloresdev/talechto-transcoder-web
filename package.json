@@ -9,6 +9,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.17.1"
+    "@astrojs/sitemap": "^3.7.0",
+    "@astrojs/svelte": "^7.2.5",
+    "@fontsource-variable/geist": "^5.2.8",
+    "@fontsource/plus-jakarta-sans": "^5.2.8",
+    "@iconify-json/lucide": "^1.2.93",
+    "@tailwindcss/vite": "^4.2.0",
+    "astro": "^5.17.1",
+    "astro-icon": "^1.1.5",
+    "astro-robots-txt": "^1.0.0",
+    "svelte": "^5.53.2",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.9.3"
   }
 }

@@ -1,17 +1,69 @@
 ---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import InteractiveMesh from "../components/InteractiveMesh.svelte";
+import Uploader from "../components/Uploader.svelte";
+import Features from "../components/Features.astro";
+import Pricing from "../components/Pricing.astro";
+import Footer from "../components/Footer.astro";
 
+const isPremium = false;
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Audio Transcoder" description="Convert your audio files instantly with Talechto. 5 free daily conversions included.">
+	<InteractiveMesh client:only="svelte"/>
+	<Navbar />
+
+	<main class="relative min-h-screen flex flex-col items-center px-6">
+		
+		{ !isPremium && (
+			<div class="w-full max-w-4xl mt-6 h-20 bg-surface-100/20 border border-border-subtle rounded-xl flex items-center justify-center animate-in fade-in duration-1000">
+				<span class="text-[9px] font-bold uppercase tracking-[0.4em] text-text-muted/40">
+					ADVERTISEMENT
+				</span>
+			</div>
+		)}
+
+		<section class={`text-center max-w-5xl ${isPremium ? 'mt-32' : 'mt-20'} mb-12`}>
+			<div class="inline-block px-3 py-1 rounded-full border border-border-subtle bg-surface-100/30 mb-8">
+				<span class="text-[10px] font-bold uppercase tracking-[0.2em]">
+					{isPremium ? (
+						<span class="text-brand-white italic">Premium Plan: <span class="text-brand-secondary">Unlimited Access</span></span>
+					) : (
+						<span class="text-text-muted">Daily Usage: <span class="text-brand-white font-black">5 / 5 Left</span></span>
+					)}
+				</span>
+			</div>
+			<h1 class="font-logo text-5xl md:text-8xl font-bold tracking-[-0.05em] leading-[0.85] text-brand-white inline-block transform scale-y-[0.9] origin-center">
+    		{isPremium ? 'The Unlimited Studio' : 'The Standard Studio'}<br/> 
+    		for Audio Files<span class="text-brand-white/30">.</span>
+			</h1>
+
+		<p class="mt-10 text-lg text-text-muted max-w-2xl mx-auto font-medium leading-relaxed">
+    	{isPremium ? (
+        	<>
+            Full engine power unlocked. Transcode high-fidelity files up to 1GB with absolute 
+            <span class="text-brand-white"> freedom</span>.
+        	</>
+    	) : (
+        	<>
+            Seamless transcoding with zero quality loss. Engineered for those who refuse to compromise on 
+            <span class="text-brand-white"> precision</span>.
+        	</>
+    	)}
+		</p>
+		</section>
+
+		<section id="converter" class="w-full max-w-2xl pb-32 scroll-mt-28">
+			<Uploader isPremium={isPremium} client:load />
+		</section>
+
+		<Features />
+
+		<Pricing isPremium={isPremium} />
+
+	</main>
+
+	<Footer />
+
+</Layout>

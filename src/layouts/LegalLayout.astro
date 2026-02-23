@@ -1,0 +1,35 @@
+---
+import Layout from "./Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+
+const { frontmatter } = Astro.props;
+---
+
+<Layout title={`${frontmatter.title} | Talechto`} description={frontmatter.description || "Talechto Legal Document"}>
+  <Navbar />
+  
+  <main class="pt-32 pb-20 px-6">
+    <div class="max-w-3xl mx-auto">
+      <header class="mb-16 border-b border-border-subtle/30 pb-10">
+        <h1 class="font-logo text-5xl md:text-7xl font-bold text-brand-white uppercase transform scale-y-90 origin-left tracking-tighter mb-4">
+          {frontmatter.title}<span class="text-brand-white/20">.</span>
+        </h1>
+        <p class="text-text-muted text-sm font-medium italic">
+          Last updated: {frontmatter.date}
+        </p>
+      </header>
+
+      <article class="prose prose-invert prose-brand max-w-none 
+        prose-headings:font-logo prose-headings:uppercase prose-headings:tracking-tighter prose-headings:scale-y-95
+        prose-h2:text-2xl prose-h2:text-brand-white prose-h2:border-b prose-h2:border-border-subtle/20 prose-h2:pb-2
+        prose-p:text-text-muted prose-p:leading-relaxed
+        prose-strong:text-brand-white prose-strong:font-bold
+        prose-li:text-text-muted">
+        <slot />
+      </article>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

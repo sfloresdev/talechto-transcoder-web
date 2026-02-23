@@ -1,0 +1,58 @@
+---
+// src/components/Features.astro
+---
+
+<section class="w-full py-24 relative overflow-hidden">
+  <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-border-subtle/40 to-transparent"></div>
+  <div class="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-border-subtle/40 to-transparent"></div>
+
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.02)_0%,transparent_70%)] pointer-events-none"></div>
+
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
+      
+      <div class="flex flex-col gap-5 group">
+        <div class="text-brand-white/50 group-hover:text-brand-secondary transition-colors duration-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M6 12l2-2 4 4 4-4 2 2"/></svg>
+        </div>
+        <div class="space-y-3">
+          <h3 class="font-logo text-lg font-bold text-brand-white uppercase tracking-tighter transform scale-y-90 origin-left">
+            Studio Grade Quality
+          </h3>
+          <p class="text-text-muted text-sm leading-relaxed font-medium">
+            High-fidelity transcoding using the <span class="text-brand-white/60">FFmpeg Engine</span>. We maintain harmonic integrity, ensuring zero unintended artifacts.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-5 group">
+        <div class="text-brand-white/50 group-hover:text-brand-secondary transition-colors duration-500">
+          <svg xmlns="http://www.w3.org/2000/astro" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div class="space-y-3">
+          <h3 class="font-logo text-lg font-bold text-brand-white uppercase tracking-tighter transform scale-y-90 origin-left">
+            Secure & Encrypted
+          </h3>
+          <p class="text-text-muted text-sm leading-relaxed font-medium">
+            Your data is protected via <span class="text-brand-white/60">SSL encryption</span>. No accounts, no tracking, just a safe environment for your media.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-5 group">
+        <div class="text-brand-white/50 group-hover:text-brand-secondary transition-colors duration-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+        </div>
+        <div class="space-y-3">
+          <h3 class="font-logo text-lg font-bold text-brand-white uppercase tracking-tighter transform scale-y-90 origin-left">
+            Privacy by Design
+          </h3>
+          <p class="text-text-muted text-sm leading-relaxed font-medium">
+            Files are processed in memory and <span class="text-brand-white/60">deleted immediately</span>. We don't store work; we just refine it and give it a new life.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

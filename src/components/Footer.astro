@@ -1,0 +1,55 @@
+---
+// src/components/Footer.astro
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="w-full border-t border-border-subtle bg-brand-primary pt-12 mt-20 overflow-hidden flex flex-col">
+  <div class="mx-auto max-w-7xl px-6 w-full">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-16">
+      
+      <div class="col-span-1 md:col-span-2">
+        <a href="/" class="flex items-center gap-3 mb-6">
+          <span class="font-logo text-2xl font-bold tracking-[-0.04em] text-brand-white leading-none inline-block transform scale-y-90 origin-left">
+            Talechto<span class="text-brand-white/40">.</span>
+          </span>
+        </a>
+        <p class="text-text-muted text-sm max-w-xs leading-relaxed font-medium">
+          Professional high-fidelity audio transcoding engine. Engineered for studio-grade precision and speed.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-brand-white text-[11px] font-black uppercase tracking-[0.2em] mb-6">Product</h4>
+        <ul class="space-y-4">
+          <li><a href="#converter" class="text-text-muted text-sm hover:text-brand-white transition-colors">Converter</a></li>
+          <li><a href="#pricing" class="text-text-muted text-sm hover:text-brand-white transition-colors">Pricing</a></li>
+          <li><a href="#about" class="text-text-muted text-sm hover:text-brand-white transition-colors">About Engine</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-brand-white text-[11px] font-black uppercase tracking-[0.2em] mb-6">Legal</h4>
+        <ul class="space-y-4">
+          <li><a href="/terms" class="text-text-muted text-sm hover:text-brand-white transition-colors">Terms</a></li>
+          <li><a href="/privacy" class="text-text-muted text-sm hover:text-brand-white transition-colors">Privacy</a></li>
+          <li><a href="mailto:sergiofloresperaltarafael@gmail.com " class="text-text-muted text-sm hover:text-brand-white transition-colors">Contact Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-border-subtle/30 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-text-muted/50">
+        © {currentYear} Talechto. All rights reserved.
+      </p>
+      <div class="flex gap-6">
+        <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-text-muted/30 italic">Built for Everyone</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="w-full mt-10 select-none pointer-events-none relative leading-none flex items-end justify-center">
+    <h2 class="font-logo text-[22vw] font-bold tracking-[-0.06em] text-white/[0.07] transform scale-y-[0.85] whitespace-nowrap leading-[0.8] mb-[-2vw]">
+      Talechto<span class="text-white/[0.12]">.</span>
+    </h2>
+  </div>
+</footer>
